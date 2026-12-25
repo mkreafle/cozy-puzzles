@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.jks
+*.keystore
+keystore.properties
+
+# Private notes and exports. Never commit these.
+/personal_files/

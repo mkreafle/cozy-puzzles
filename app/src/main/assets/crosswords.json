@@ -1,0 +1,1340 @@
+{
+ "app": "cozypuzzles-pack",
+ "format": 1,
+ "id": "builtin",
+ "title": "Built in",
+ "crosswords": [
+  {
+   "id": "easy-1",
+   "title": "Warm-Up",
+   "level": "EASY",
+   "rows": [
+    "#ACTS",
+    "#RARE",
+    "AGREE",
+    "SURE#",
+    "KEYS#"
+   ],
+   "across": [
+    "Parts of a play",
+    "Hard to find, like a first edition",
+    "Share the same opinion",
+    "\"Of course!\"",
+    "They open locks"
+   ],
+   "down": [
+    "Quarrel",
+    "Hold and take along",
+    "Oaks and maples",
+    "Use your eyes",
+    "Pose a question"
+   ]
+  },
+  {
+   "id": "easy-2",
+   "title": "Bird's-Eye View",
+   "level": "EASY",
+   "rows": [
+    "#MET#",
+    "BOARD",
+    "ANGER",
+    "DELAY",
+    "#YET#"
+   ],
+   "across": [
+    "Got to know",
+    "Chess is played on one",
+    "Strong feeling of being mad",
+    "Put off until later",
+    "\"Are we there ___?\""
+   ],
+   "down": [
+    "Coins and bills",
+    "Bald bird on U.S. seals",
+    "Reward for a good dog",
+    "The opposite of good",
+    "Not wet"
+   ]
+  },
+  {
+   "id": "easy-3",
+   "title": "Quiet Day",
+   "level": "EASY",
+   "rows": [
+    "##HUB",
+    "CAUSE",
+    "ARMED",
+    "LEADS",
+    "MAN##"
+   ],
+   "across": [
+    "Center of a wheel",
+    "Make happen",
+    "Carrying weapons",
+    "Goes first",
+    "Snow___, winter figure"
+   ],
+   "down": [
+    "A person, to a dog",
+    "Secondhand, like many books",
+    "Cats love to nap on them",
+    "Peaceful",
+    "Length times width"
+   ]
+  },
+  {
+   "id": "easy-4",
+   "title": "By the Water",
+   "level": "EASY",
+   "rows": [
+    "#THAN",
+    "SHORE",
+    "TERMS",
+    "ASSET",
+    "REED#"
+   ],
+   "across": [
+    "\"Easier said ___ done\"",
+    "Where waves meet land",
+    "School year divisions",
+    "Something valuable to have",
+    "Tall plant at a pond's edge"
+   ],
+   "down": [
+    "The ones right here",
+    "Black Beauty, for one",
+    "Long-___ (like an orangutan)",
+    "Home for eggs and chicks",
+    "It twinkles at night"
+   ]
+  },
+  {
+   "id": "easy-5",
+   "title": "Out for a Ride",
+   "level": "EASY",
+   "rows": [
+    "#SHOT",
+    "#TOUR",
+    "FORTY",
+    "ELSE#",
+    "DEER#"
+   ],
+   "across": [
+    "Photo",
+    "Guided walk through a museum",
+    "Four times ten",
+    "\"What ___ is new?\"",
+    "Bambi and his mother"
+   ],
+   "down": [
+    "Took without asking",
+    "It wears a saddle",
+    "___ space",
+    "Give it a go",
+    "Gave dinner to"
+   ]
+  },
+  {
+   "id": "easy-6",
+   "title": "Good Humor",
+   "level": "EASY",
+   "rows": [
+    "#PLAY",
+    "#RAGE",
+    "JOKES",
+    "EVEN#",
+    "TEST#"
+   ],
+   "across": [
+    "\"Romeo and Juliet,\" for example",
+    "Fury",
+    "Knock-knock lines",
+    "Like 2, 4 and 6",
+    "School exam"
+   ],
+   "down": [
+    "Show to be true",
+    "Superior and Erie",
+    "Secret ___ (spy)",
+    "The opposite of no",
+    "Fast airplane"
+   ]
+  },
+  {
+   "id": "easy-7",
+   "title": "Map Room",
+   "level": "EASY",
+   "rows": [
+    "LOAD#",
+    "ATLAS",
+    "WHITE",
+    "SEVEN",
+    "#REST"
+   ],
+   "across": [
+    "Fill the dishwasher",
+    "Book of maps",
+    "Color of a polar bear",
+    "Days in a week",
+    "Take a break"
+   ],
+   "down": [
+    "Rules of the land",
+    "Not this one, the ___ one",
+    "Living",
+    "Calendar squares",
+    "Put in the mail"
+   ]
+  },
+  {
+   "id": "easy-8",
+   "title": "Seashell",
+   "level": "EASY",
+   "rows": [
+    "##LAB",
+    "SHELL",
+    "CEASE",
+    "ARROW",
+    "NON##"
+   ],
+   "across": [
+    "Popular dog breed, for short",
+    "A turtle carries one",
+    "Stop",
+    "It's shot from a bow",
+    "Opening for \"fiction\" or \"stop\""
+   ],
+   "down": [
+    "Gain knowledge",
+    "Too",
+    "Put out birthday candles",
+    "Read over quickly",
+    "One who saves the day"
+   ]
+  },
+  {
+   "id": "easy-9",
+   "title": "In Color",
+   "level": "EASY",
+   "rows": [
+    "#CAN#",
+    "MORAL",
+    "ALIKE",
+    "POSED",
+    "#RED#"
+   ],
+   "across": [
+    "Soup container",
+    "Lesson at the end of a fable",
+    "Nearly the same",
+    "Sat for a portrait",
+    "Color of a ladybug"
+   ],
+   "down": [
+    "Blue or green",
+    "Get up, in old stories",
+    "___ mole-rat (hairless digger)",
+    "It shows where treasure is buried",
+    "Was in front"
+   ]
+  },
+  {
+   "id": "easy-10",
+   "title": "Seeing Double",
+   "level": "EASY",
+   "rows": [
+    "#SAKE",
+    "#TWIN",
+    "BRAND",
+    "YARD#",
+    "EYES#"
+   ],
+   "across": [
+    "\"For goodness' ___!\"",
+    "One of two born together",
+    "Name on a label",
+    "Three feet",
+    "Owls have big ones"
+   ],
+   "down": [
+    "Cat without a home",
+    "In the know",
+    "Types",
+    "Last word of many stories, after \"The\"",
+    "\"See you later!\""
+   ]
+  },
+  {
+   "id": "easy-11",
+   "title": "Early Riser",
+   "level": "EASY",
+   "rows": [
+    "#BARE",
+    "#AWAY",
+    "TRACE",
+    "WOKE#",
+    "ONES#"
+   ],
+   "across": [
+    "Like trees in winter",
+    "Not at home",
+    "Copy through thin paper",
+    "Got out of dreamland",
+    "Small bills"
+   ],
+   "down": [
+    "Nobleman below a viscount",
+    "Not sleeping",
+    "Runs against others",
+    "Needle's hole",
+    "A pair"
+   ]
+  },
+  {
+   "id": "easy-12",
+   "title": "Happy Camper",
+   "level": "EASY",
+   "rows": [
+    "CAMP#",
+    "ALERT",
+    "RATIO",
+    "ERROR",
+    "#MORE"
+   ],
+   "across": [
+    "Sleep in a tent",
+    "Watchful",
+    "3 to 1, for one",
+    "Mistake",
+    "\"Please, sir, I want some ___\""
+   ],
+   "down": [
+    "Look after, with \"for\"",
+    "Clock sound that ends a dream",
+    "City subway",
+    "Earlier",
+    "Ripped"
+   ]
+  },
+  {
+   "id": "easy-13",
+   "title": "Sweet Tooth",
+   "level": "EASY",
+   "rows": [
+    "#COOK",
+    "#RULE",
+    "CANDY",
+    "ONCE#",
+    "PEER#"
+   ],
+   "across": [
+    "Make dinner",
+    "\"No talking,\" for one",
+    "Halloween haul",
+    "\"___ upon a time\"",
+    "Someone your own age"
+   ],
+   "down": [
+    "Tall wading bird",
+    "Small part of a pound",
+    "Like a big sister",
+    "Piano part",
+    "Police officer"
+   ]
+  },
+  {
+   "id": "easy-14",
+   "title": "Blue Sky",
+   "level": "EASY",
+   "rows": [
+    "##RAW",
+    "OMEGA",
+    "FILES",
+    "FLASH",
+    "SKY##"
+   ],
+   "across": [
+    "Not cooked",
+    "Last Greek letter",
+    "Office cabinet contents",
+    "Camera's burst of light",
+    "Where clouds float"
+   ],
+   "down": [
+    "Race with a baton",
+    "A very long time",
+    "Clean with soap",
+    "Show-___ (they love attention)",
+    "Kitten's drink in cartoons"
+   ]
+  },
+  {
+   "id": "easy-15",
+   "title": "Page Turner",
+   "level": "EASY",
+   "rows": [
+    "#SAGA",
+    "#TURN",
+    "TODAY",
+    "IRIS#",
+    "PETS#"
+   ],
+   "across": [
+    "Long family story",
+    "Flip, as a page",
+    "Between yesterday and tomorrow",
+    "Colored part of the eye",
+    "Cats and dogs, often"
+   ],
+   "down": [
+    "Place to shop",
+    "Close look at the books",
+    "What cows graze on",
+    "\"___ questions?\"",
+    "Extra money for a waiter"
+   ]
+  },
+  {
+   "id": "easy-16",
+   "title": "First Flight",
+   "level": "EASY",
+   "rows": [
+    "#SAW#",
+    "PILOT",
+    "ADORE",
+    "DENSE",
+    "#SET#"
+   ],
+   "across": [
+    "Tool with teeth",
+    "Person in the cockpit",
+    "Love very much",
+    "Like a thick forest",
+    "Lay the table"
+   ],
+   "down": [
+    "A triangle has three",
+    "By yourself",
+    "The opposite of best",
+    "Bottom of a cat's paw",
+    "Golf ball holder"
+   ]
+  },
+  {
+   "id": "easy-17",
+   "title": "Your Move",
+   "level": "EASY",
+   "rows": [
+    "#MAT#",
+    "BORED",
+    "EVERY",
+    "GENRE",
+    "#SAY#"
+   ],
+   "across": [
+    "Welcome ___",
+    "With nothing to do",
+    "Each",
+    "Mystery or romance",
+    "Speak"
+   ],
+   "down": [
+    "Changes homes",
+    "Place for a concert or a game",
+    "Kind of cloth for towels",
+    "Ask for scraps, like a dog",
+    "Change the color of"
+   ]
+  },
+  {
+   "id": "easy-18",
+   "title": "Creature Comforts",
+   "level": "EASY",
+   "rows": [
+    "#SNAP",
+    "#HOLE",
+    "HABIT",
+    "IDLE#",
+    "SEEN#"
+   ],
+   "across": [
+    "Sound of fingers or a twig",
+    "A rabbit lives in one",
+    "Something you do without thinking",
+    "Doing nothing",
+    "Spotted"
+   ],
+   "down": [
+    "Cool spot under a tree",
+    "Like a duke or duchess",
+    "Visitor from another planet",
+    "Stroke a cat",
+    "Belonging to him"
+   ]
+  },
+  {
+   "id": "easy-19",
+   "title": "Busy Bees",
+   "level": "EASY",
+   "rows": [
+    "#CRAB",
+    "WHILE",
+    "AISLE",
+    "KNEES",
+    "EASY#"
+   ],
+   "across": [
+    "Beach animal that walks sideways",
+    "During the time that",
+    "Path between bookshelves",
+    "Leg joints",
+    "Not hard"
+   ],
+   "down": [
+    "Fine cups and plates",
+    "Gets up, like the sun",
+    "Narrow city lane for a cat",
+    "Honey makers",
+    "Stop sleeping"
+   ]
+  },
+  {
+   "id": "easy-20",
+   "title": "Merry Company",
+   "level": "EASY",
+   "rows": [
+    "#PUB#",
+    "SALES",
+    "INTRO",
+    "MERRY",
+    "#LAY#"
+   ],
+   "across": [
+    "Place for a pint",
+    "Bargain hunters love them",
+    "Opening part, for short",
+    "\"___ Christmas!\"",
+    "Produce an egg"
+   ],
+   "down": [
+    "One box in a comic strip",
+    "Extremely",
+    "Straw or blue follower",
+    "___ card (phone part)",
+    "Bean in tofu"
+   ]
+  },
+  {
+   "id": "medium-1",
+   "title": "On the Wing",
+   "level": "MEDIUM",
+   "rows": [
+    "TOES#####",
+    "AIRED#LED",
+    "PLANE#EVE",
+    "###ATTAIN",
+    "BUTTERFLY",
+    "APIECE###",
+    "ROE#TASTE",
+    "END#STEER",
+    "#####YEAR"
+   ],
+   "across": [
+    "Ballerina's support",
+    "Broadcast",
+    "Showed the way",
+    "Carpenter's smoothing tool",
+    "December 24, for one",
+    "Reach, as a goal",
+    "Graduate of a chrysalis",
+    "For each one",
+    "Fish eggs",
+    "Sweet or sour sense",
+    "\"The ___\" (final words)",
+    "Handle the wheel",
+    "Twelve months"
+   ],
+   "down": [
+    "Kind of dancing with noisy shoes",
+    "Squeaky hinge's need",
+    "Historical period",
+    "Upper house in Washington",
+    "Discovers, as a sleuth might",
+    "One sheet of a book",
+    "Like a fairy-tale stepmother",
+    "Say it isn't so",
+    "Agreement between nations",
+    "Without any covering",
+    "\"Once ___ a time\"",
+    "Even in the score",
+    "Understand",
+    "Drink for Alice and the Hatter",
+    "Make a slip"
+   ]
+  },
+  {
+   "id": "medium-2",
+   "title": "True Colors",
+   "level": "MEDIUM",
+   "rows": [
+    "SHE###GAS",
+    "HURT##RUE",
+    "YEARS#ADD",
+    "###UTOPIA",
+    "CHAMELEON",
+    "HELPED###",
+    "ALL#LEGAL",
+    "OLE##RATE",
+    "SOY###PET"
+   ],
+   "across": [
+    "Agatha Raisin, for one",
+    "Balloon filler",
+    "Injured",
+    "Regret",
+    "Dog owners multiply them by seven",
+    "Put in, as a pinch of salt",
+    "Thomas More's perfect island",
+    "Lizard that can change its looks",
+    "Lent a hand",
+    "Everything",
+    "Allowed by law",
+    "Bullring cheer",
+    "Give stars to, as a book",
+    "___ sauce",
+    "Animal with a vet, often"
+   ],
+   "down": [
+    "Like a wallflower",
+    "Shade of color",
+    "Long stretch of time",
+    "Future raisin",
+    "___book, for listening",
+    "Four-door car",
+    "Winning suit in bridge",
+    "Bridge metal",
+    "More like fine wine",
+    "Total disorder",
+    "Phone greeting",
+    "Where a bowling ball rolls",
+    "Space between teeth",
+    "Had supper",
+    "Allowed"
+   ]
+  },
+  {
+   "id": "medium-3",
+   "title": "Quiet, Please",
+   "level": "MEDIUM",
+   "rows": [
+    "HAT###AFT",
+    "ICE###LEA",
+    "STAR#MILK",
+    "###USABLE",
+    "LIBRARIAN",
+    "ARRAYS###",
+    "SOIL#HERE",
+    "END###GUY",
+    "RYE###ONE"
+   ],
+   "across": [
+    "Topper for the Cat in a Seuss book",
+    "Toward the stern",
+    "Skater's surface",
+    "Meadow, to a poet",
+    "Lead in a movie",
+    "Barn cat's bonus",
+    "In working order",
+    "One who may shush you",
+    "Orderly arrangements",
+    "Gardener's dirt",
+    "\"The Little Free Library is right ___\"",
+    "Finish",
+    "Fellow",
+    "Holden Caulfield's \"catcher\" field",
+    "Solo number"
+   ],
+   "down": [
+    "Hers partner",
+    "Do something",
+    "Earl Grey, for one",
+    "Suspect's \"I was elsewhere\"",
+    "Chap, casually",
+    "Not available, as a seat",
+    "Out in the country",
+    "Heron's wetland",
+    "Put into words",
+    "Red dot that drives cats wild",
+    "A fire station burning down, for example",
+    "White-gown wearer, often",
+    "Self-importance",
+    "Go like a greyhound",
+    "Hurricane's center"
+   ]
+  },
+  {
+   "id": "medium-4",
+   "title": "Storytellers",
+   "level": "MEDIUM",
+   "rows": [
+    "TOP###BAG",
+    "OWE###ILL",
+    "ONTO##TEA",
+    "###POWERS",
+    "NOVELISTS",
+    "AMENDS###",
+    "MEN##HAIR",
+    "EGO###TOE",
+    "DAM###END"
+   ],
+   "across": [
+    "Highest point",
+    "Tote for library books",
+    "Have a debt",
+    "Under the weather",
+    "Aware of, as a scheme",
+    "Kettle's purpose, often",
+    "Superhero's gifts",
+    "Austen and Christie, for two",
+    "Something to make after a quarrel",
+    "Steinbeck's \"Of Mice and ___\"",
+    "Rapunzel let hers down",
+    "Freud's \"I\"",
+    "Stubbed digit",
+    "Beaver's project",
+    "Finale"
+   ],
+   "down": [
+    "Also",
+    "Have on your shelf",
+    "Animal with a vet, often",
+    "Snacks lightly, with \"small\"",
+    "Wide awake",
+    "Cinderella's slipper material",
+    "Library sign in the morning",
+    "Like antiques",
+    "Request to a genie",
+    "Christened",
+    "Alpha's opposite",
+    "Cobra's weapon",
+    "Finished one's plate",
+    "Charged particle",
+    "\"A Study in Scarlet\" shade"
+   ]
+  },
+  {
+   "id": "medium-5",
+   "title": "Beach Read",
+   "level": "MEDIUM",
+   "rows": [
+    "REAL#####",
+    "EAGER#DEN",
+    "DRONE#APE",
+    "###STATIC",
+    "PAPERBACK",
+    "ARISES###",
+    "LET#AUDIT",
+    "MAY#TRACE",
+    "#####DYED"
+   ],
+   "across": [
+    "Not imaginary",
+    "Like a beaver, in a saying",
+    "Fox's home",
+    "Male bee",
+    "Gorilla or gibbon",
+    "Sweater's cling",
+    "Softcover book",
+    "Comes up",
+    "Gave permission",
+    "Tax inspection",
+    "Month of flowers",
+    "Faint sign left behind",
+    "Like Easter eggs"
+   ],
+   "down": [
+    "\"A Study in Scarlet\" shade",
+    "Floppy basset hound feature",
+    "In the past",
+    "Parts of reading glasses",
+    "Quiet getaway",
+    "Facts and figures",
+    "Like the \"Odyssey\"",
+    "Giraffe's long feature",
+    "Ridiculous",
+    "Beach tree",
+    "Neighborhood",
+    "Feeling of sympathy",
+    "24 hours",
+    "Skater's surface",
+    "___ talk (online lecture)"
+   ]
+  },
+  {
+   "id": "medium-6",
+   "title": "New Line",
+   "level": "MEDIUM",
+   "rows": [
+    "CAR###ASH",
+    "AGO###RYE",
+    "NEWS##ERA",
+    "###PEANUT",
+    "PARAGRAPH",
+    "AVENGE###",
+    "RAP##ANTI",
+    "TIL###OWN",
+    "SLY###WON"
+   ],
+   "across": [
+    "Garage occupant",
+    "Fireplace leftover",
+    "\"Long, long ___\"",
+    "Deli bread",
+    "Headlines",
+    "Victorian, for one",
+    "Elephant's snack",
+    "Indented part of a page",
+    "Get even for",
+    "Knock on the door",
+    "Not pro",
+    "Up to, for short",
+    "Possess",
+    "Like a fox",
+    "Took first prize"
+   ],
+   "down": [
+    "Is able to",
+    "Candle count on a cake",
+    "Use the oars",
+    "Gladiator's place",
+    "Pancake topper",
+    "Wild moor, as in \"Wuthering Heights\"",
+    "Reach from bank to bank",
+    "What Humpty Dumpty was",
+    "Region",
+    "Actors play them",
+    "\"To no ___\" (without success)",
+    "Answer",
+    "This minute",
+    "Bookends come in this number",
+    "Chaucer's pilgrims met at one"
+   ]
+  },
+  {
+   "id": "medium-7",
+   "title": "Once Upon a Time",
+   "level": "MEDIUM",
+   "rows": [
+    "SOAP#####",
+    "AUTO##COD",
+    "CREED#ONE",
+    "###TRACTS",
+    "STORYBOOK",
+    "LAWYER###",
+    "APE#ROOMS",
+    "YES##AREA",
+    "#####DENY"
+   ],
+   "across": [
+    "Daytime TV drama",
+    "Vehicle",
+    "Fish and chips fish",
+    "Statement of belief",
+    "Lonely number",
+    "Large pieces of land",
+    "Bedtime reading",
+    "John Grisham hero, often",
+    "King Kong, for one",
+    "Clue has a kitchen, a library and seven more",
+    "\"I'd love to!\"",
+    "Neighborhood",
+    "Say it isn't so"
+   ],
+   "down": [
+    "Spider's egg holder",
+    "Belonging to us",
+    "Dined",
+    "Emily Dickinson's field",
+    "Chanel of fashion",
+    "Aware of, as a scheme",
+    "Writer's spot",
+    "Sock-eating machine",
+    "In another country",
+    "Defeat a dragon",
+    "Gift wrapper's need",
+    "Has to pay",
+    "Miner's find",
+    "Chess pieces",
+    "\"You don't ___!\""
+   ]
+  },
+  {
+   "id": "medium-8",
+   "title": "Save My Place",
+   "level": "MEDIUM",
+   "rows": [
+    "#CAR##OFF",
+    "#AHEM#FRO",
+    "#BABE#FAN",
+    "###URGENT",
+    "BOOKMARKS",
+    "APPEAL###",
+    "SET#IONS#",
+    "ARE#DROP#",
+    "LAD##ERA#"
+   ],
+   "across": [
+    "Train section",
+    "Not on",
+    "Throat-clearing sound",
+    "To's partner",
+    "Movie pig who herds sheep",
+    "Devoted follower",
+    "Needing attention right away",
+    "They save your place",
+    "Attraction",
+    "Matching collection",
+    "Charged particles",
+    "\"There you ___!\"",
+    "Bit of rain",
+    "Young fellow",
+    "Age in history books"
+   ],
+   "down": [
+    "Taxi",
+    "Detective's cry",
+    "Scold",
+    "Hold out",
+    "Honest",
+    "Times and Helvetica",
+    "Ariel, for one",
+    "In great numbers",
+    "Forming the bottom layer",
+    "\"Carmen,\" for one",
+    "Made a choice",
+    "Neither's partner",
+    "Place for a facial"
+   ]
+  },
+  {
+   "id": "medium-9",
+   "title": "By the Pond",
+   "level": "MEDIUM",
+   "rows": [
+    "######DAY",
+    "COMB#GONE",
+    "OVAL#REDS",
+    "REMOTE###",
+    "DRAGONFLY",
+    "###GOALIE",
+    "WIDE#DEAL",
+    "HOUR#EARL",
+    "ONE######"
+   ],
+   "across": [
+    "Week part",
+    "Rooster's crest",
+    "\"___ with the Wind\"",
+    "Egg-shaped",
+    "Cincinnati team",
+    "Often lost in the couch cushions",
+    "Pond insect with four clear wings",
+    "Player by the net",
+    "Broad",
+    "Hand out cards",
+    "Sixty minutes",
+    "Downton Abbey's Robert, by title",
+    "Solo number"
+   ],
+   "down": [
+    "Female rabbit or deer",
+    "Pride ___ Prejudice",
+    "\"I'd love to!\"",
+    "Lamp's line",
+    "\"Somewhere ___ the Rainbow\"",
+    "___ Bear (one of the three Goldilocks met)",
+    "Online diarist",
+    "Pin-pulled weapon",
+    "Overly",
+    "Tiny jumper on a dog",
+    "Pinocchio, at times",
+    "Shout",
+    "Owl's question",
+    "Bit of chemistry with a charge",
+    "Like a library book on its last day"
+   ]
+  },
+  {
+   "id": "medium-10",
+   "title": "Prickly Friend",
+   "level": "MEDIUM",
+   "rows": [
+    "POPS#####",
+    "EURO##ALE",
+    "GROUP#NIL",
+    "###ROUTES",
+    "PORCUPINE",
+    "ORIENT###",
+    "LAD#DOSES",
+    "OLE##WERE",
+    "#####NEAT"
+   ],
+   "across": [
+    "Bursts, as bubbles",
+    "Coin in Paris",
+    "Pub drink",
+    "Book club, for one",
+    "Zero, in soccer",
+    "Mail carriers' paths",
+    "Animal with thousands of quills",
+    "___ Express (Poirot's train)",
+    "Boy, in Scotland",
+    "Medicine amounts",
+    "Bullring cheer",
+    "\"We ___ Liars\" (E. Lockhart novel)",
+    "Tidy"
+   ],
+   "down": [
+    "Coat hook",
+    "\"___ Town\"",
+    "Expert",
+    "Where a river begins",
+    "Opposed to",
+    "Claim on a house",
+    "\"Or ___!\"",
+    "Place to adopt a stray",
+    "Billy Joel's kind of girl",
+    "Sport on horseback",
+    "Spoken",
+    "Carousel, for one",
+    "Understand",
+    "Historical period",
+    "Ready partner"
+   ]
+  },
+  {
+   "id": "hard-1",
+   "title": "The Classics Shelf",
+   "level": "HARD",
+   "rows": [
+    "STAR#ACES#PRIDE",
+    "TIME#TRUE#HONED",
+    "IBIS#TORE#OWNED",
+    "LITTLEWOMEN#SPY",
+    "LAY#END##REV###",
+    "###MAD#EAR#ITCH",
+    "SHOES##AGO#AURA",
+    "NORTHANGERABBEY",
+    "OUCH#VOL##CLAWS",
+    "BRAY#ATE#RUE###",
+    "###LEI##SET#CAT",
+    "SPA#BLACKBEAUTY",
+    "CARGO#BLUE#DROP",
+    "ALIEN#LULL#DINE",
+    "MEATY#EELS#SEES"
+   ],
+   "across": [
+    "Reviewer's unit",
+    "Four in a deck",
+    "Mr. Darcy's flaw, some say",
+    "It flies",
+    "Like nonfiction",
+    "Sharpened",
+    "Sacred bird of ancient Egypt",
+    "Rushed, with \"off\"",
+    "Confessed, with \"up\"",
+    "Novel about the March sisters (2 words)",
+    "John le Carré character",
+    "Put down",
+    "Close",
+    "Gun, as an engine",
+    "Like Alice's tea party host",
+    "Corn unit",
+    "Flea's gift",
+    "Cobbler's stock",
+    "Gone by",
+    "Mysterious glow",
+    "Austen's spoof of Gothic novels (2 words)",
+    "\"That hurt!\"",
+    "Encyclopedia part: Abbr.",
+    "Reasons for a scratching post",
+    "Eeyore's sound, presumably",
+    "Put away",
+    "Bitterly regret",
+    "Hawaiian garland",
+    "Group of matching volumes",
+    "Pet that may sit on your open book",
+    "Mud bath site",
+    "Anna Sewell's equine narrator (2 words)",
+    "Freight",
+    "Feeling down",
+    "Let fall",
+    "E.T., for one",
+    "Quiet spell",
+    "Have a formal meal",
+    "Full of substance",
+    "Slippery swimmers",
+    "Goes out with"
+   ],
+   "down": [
+    "\"___ Life\" (Louise Penny's first Gamache mystery)",
+    "Shinbone",
+    "\"Jaws\" island",
+    "Remainder",
+    "Go to",
+    "Three, proverbially",
+    "Irish currency",
+    "Appear to be",
+    "Call",
+    "Theater section",
+    "Country lodgings",
+    "Profound",
+    "Small whirlpool",
+    "Dog walker's need",
+    "Typo, for example",
+    "Workable",
+    "Simple carbon group, in chemistry",
+    "Two under par",
+    "Mature",
+    "Big brass instrument",
+    "Ship's company",
+    "Makes horse feed",
+    "Lady Catherine de Bourgh, for one",
+    "Time between chimes, on some clocks",
+    "Black-and-white whale",
+    "Be of use",
+    "\"To be, or ___ to be\"",
+    "Like some angles",
+    "Star Wars heroes",
+    "Piano key wood, once",
+    "Yorick's remains",
+    "Two-time Nobel winner Marie",
+    "Make up (for)",
+    "Uses a keyboard",
+    "Con",
+    "Like a vampire's complexion",
+    "Diva's solo",
+    "Competent",
+    "Red herring, falsely",
+    "Tacks on",
+    "Understand"
+   ]
+  },
+  {
+   "id": "hard-2",
+   "title": "Animal Kingdom",
+   "level": "HARD",
+   "rows": [
+    "GRABS#ARTS#ALL#",
+    "AURAL#LIEU#POOL",
+    "SLIDE#SNAP#RACE",
+    "HEDGEHOG#PROFIT",
+    "###EVE##MEAN###",
+    "CAR#ERA#ORB#LEA",
+    "IDEA#OILS#BRING",
+    "GOLDENRETRIEVER",
+    "ABIDE#IDLE#DIME",
+    "REC#RAN#YET#DYE",
+    "###WING##VOW###",
+    "SURREY#ELEPHANT",
+    "AREA#WAVE#POKER",
+    "DEFT#ARIA#ELITE",
+    "#ASH#YELP#DENSE"
+   ],
+   "across": [
+    "Snatches",
+    "Museum's concern",
+    "The whole lot",
+    "Heard with the ears",
+    "In ___ of (instead)",
+    "Place for laps",
+    "Playground feature",
+    "Lose one's temper",
+    "Tortoise and hare's contest",
+    "Mrs. Tiggy-Winkle, in Beatrix Potter",
+    "Bottom-line hope",
+    "Night before",
+    "Average",
+    "Dog's head-out-the-window spot",
+    "Jazz Age, for one",
+    "Crystal ball, for one",
+    "Grazing land",
+    "Lightbulb over a cartoon head",
+    "Painter's medium",
+    "Fetch",
+    "Friendly dog with a honey-colored coat (2 words)",
+    "Put up with",
+    "Run in neutral",
+    "FDR's coin",
+    "Kind of room with a ping-pong table",
+    "Managed",
+    "Up to now",
+    "Salon supply",
+    "Bird's lifter, or a mansion's part",
+    "Altar promise",
+    "County south of London",
+    "Babar, for one",
+    "Region",
+    "Surfer's need",
+    "Fireplace tool",
+    "Nimble",
+    "Tosca's number",
+    "Upper crust",
+    "Volcano's output",
+    "Cry from a stepped-on pup",
+    "Slow to catch on"
+   ],
+   "down": [
+    "Deep cut",
+    "Reign",
+    "Like a camel's habitat",
+    "Sheriff's star",
+    "Place for a magician's ace",
+    "In addition",
+    "Bilbo's find",
+    "Miss Marple's afternoon habit",
+    "Evening meal",
+    "Baker's cover-up",
+    "Laze about",
+    "Places, in Latin",
+    "Rented out",
+    "Long-legged fisher",
+    "Synagogue leader",
+    "For the greater part",
+    "Churchill prop",
+    "Southwestern brick",
+    "Indiana Jones find",
+    "Being broadcast",
+    "Furious",
+    "Foe",
+    "See eye to eye",
+    "Say further",
+    "Kind of modern lightbulb",
+    "Clifford the big dog's color",
+    "Like a haunted house",
+    "Chaucer pilgrim with a tale",
+    "Regardless",
+    "Outdid",
+    "Steinbeck's grapes had it",
+    "Entire",
+    "Like Eeyore",
+    "Fertilizer compound",
+    "Whistle blowers, for short",
+    "Wicked",
+    "Frog's move",
+    "Related",
+    "Butterfly catchers",
+    "Family history chart",
+    "Exist"
+   ]
+  },
+  {
+   "id": "hard-3",
+   "title": "Elementary",
+   "level": "HARD",
+   "rows": [
+    "SNAP#ACHE##GRAB",
+    "MINE#LLAMA#HIRE",
+    "ACNE#MINOR#ONCE",
+    "SHERLOCK#SOUGHT",
+    "HEX#ASK#TELL###",
+    "###FIT##ONE#GAP",
+    "WISER#SARI#FAME",
+    "ASTUDYINSCARLET",
+    "SLID#ONTO#LOANS",
+    "PER#MUG##HIM###",
+    "###PANS#PUB#ASH",
+    "SPRING#MORIARTY",
+    "POOL#EMAIL#GRAM",
+    "ELSE#RAISE#EARN",
+    "DOES##SLED#DYES"
+   ],
+   "across": [
+    "Ginger cookie sound",
+    "Dull pain",
+    "Snatch",
+    "\"That's not yours, it's ___!\"",
+    "Woolly Andean animal",
+    "Bring on staff",
+    "Teen's skin trouble",
+    "Not serious",
+    "One time only",
+    "Detective at 221B Baker Street",
+    "Looked for",
+    "Witch's curse",
+    "Inquire",
+    "Bluffer's giveaway",
+    "In good shape",
+    "Smallest prime's predecessor",
+    "London Tube rider's \"mind the ___\"",
+    "More like an owl, it's said",
+    "Garment in New Delhi",
+    "Celebrity",
+    "1887 novel that introduced Dr. Watson (4 words)",
+    "Moved like an otter downhill",
+    "Not fooled by",
+    "Library transactions",
+    "For each",
+    "Cocoa holder",
+    "That fellow",
+    "Gives a bad review",
+    "The Admiral Benbow or the Prancing Pony",
+    "Baseball bat wood",
+    "Season for ducklings",
+    "\"The Napoleon of crime\"",
+    "Game with pockets",
+    "Inbox item",
+    "Paper clip's weight, about",
+    "In addition, after \"what\"",
+    "Lift",
+    "Bring home",
+    "Female deer",
+    "Husky's haul",
+    "Colors"
+   ],
+   "down": [
+    "Huge hit",
+    "Special corner of the market",
+    "Building addition",
+    "Look closely",
+    "Not quite",
+    "Mouse sound",
+    "Coil of yarn",
+    "Moody music genre",
+    "Graveyard spirit",
+    "Bilbo's find",
+    "Cat's back shape, when startled",
+    "Borscht ingredient",
+    "Poison served with \"Old Lace\"",
+    "Scottish landowner",
+    "Matador's cheer",
+    "Statue's trunk",
+    "Capulet and Montague matter",
+    "Fancy party",
+    "Prayer's end",
+    "Strokes, as a cat",
+    "Stinging insect that makes paper",
+    "Treasure site, perhaps",
+    "Use a spoon",
+    "Does as a canary does",
+    "Picnic pest",
+    "Gift tag word",
+    "Like Beth, compared with Jo",
+    "Whodunit suspect's defense",
+    "Checkers piece",
+    "Threw with force",
+    "Unread books often form them",
+    "Graceful composure",
+    "Impressive display",
+    "Cat's silent request for dinner",
+    "Church songs",
+    "Drove too fast",
+    "Traveler Marco",
+    "Beauty's request of her father",
+    "Owl's delivery, at Hogwarts",
+    "Like good cheddar",
+    "Moms"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+# Cozy Puzzles personal file
+#
+# Fill this in for someone, save it, and copy it to their device.
+# In the app: My Puzzles, then "Add from a file".
+#
+# Lines that start with # are ignored. Leave out any part you don't want.
+# The app keeps this on the device and never sends it anywhere, but the file
+# itself is ordinary text that anyone can read, so share it privately.
+
+To:
+From:
+
+[Welcome message]
+# Shown on the home screen once, until it's closed. For example:
+# I made this for you.
+
+[Special dates]
+# One on each line: date | title | message. The message is optional.
+# Shown on the home screen on that day, every year. For example:
+# 14 June | Our anniversary | Dinner is on me tonight.
+# 3 March | Happy birthday! | Look under the bed.
+
+# To choose which holidays to decorate for, take the # off the next two lines
+# and keep the ones you want.
+# [Holidays]
+# New Year, Lunar New Year, Valentine's Day, St. Patrick's Day, Easter, Fourth of July, Halloween, Thanksgiving, Hanukkah, Christmas
+
+# To add a word list for Word Search and Word Scramble, take the # off these
+# lines and use your own words. You can add more lists the same way.
+# [Word list: Our Favorite Places]
+# Lighthouse, Bookshop, Mountains
